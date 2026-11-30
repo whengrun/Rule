@@ -54,10 +54,10 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,openaicom.imgix.net
   - DOMAIN,production-openaicom-storage.azureedge.net
-  - DOMAIN,chatgpt.livekit.cloud
-  - DOMAIN,host.livekit.cloud
-  - DOMAIN,turn.livekit.cloud
-  - DOMAIN,chatgpt.site
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - DOMAIN-SUFFIX,chatgpt.site
   # DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   # DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   # DOMAIN,openaicomproductionae4b.blob.core.windows.net
@@ -72,6 +72,10 @@ payload:
   - DOMAIN-SUFFIX,identrust.com
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,oaistatsig.com
+  - DOMAIN-SUFFIX,featureassets.org
+  - DOMAIN-SUFFIX,api.statsig.com
+  - DOMAIN-KEYWORD,chatgpt-async-webps
 
   # OpenAI IP 段
   - IP-CIDR,160.79.104.0/23,no-resolve
@@ -138,14 +142,25 @@ payload:
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,claude
   - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN,clau.de
+  - DOMAIN,servd-anthropic-website.b-cdn.net
 
   # >> POE
   - DOMAIN-SUFFIX,poe.com
+  - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+  - DOMAIN-SUFFIX,poecdn.net
+  - DOMAIN-SUFFIX,qpoe.com
 
   # >> Meta AI
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,meta.com
+  - DOMAIN,imagine.meta.com
+  - DOMAIN-SUFFIX,metaaivm.com
+
+  # Meta AI Muse
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,ecto1.ai
 
   # >> Cloudflare AI Gateway
   - DOMAIN,gateway.ai.cloudflare.com
@@ -164,10 +179,31 @@ payload:
   # api.*.githubcopilot.com is not required, since the ip & asn information are coming from api.github.com
   # see https://github.com/SukkaW/Surge/pull/46#discussion_r1849641627
   - DOMAIN,api.github.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,api.githubcopilot.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
+  - DOMAIN,copilot-telemetry-service.githubusercontent.com
+  # GitHub / Microsoft Copilot
+  - DOMAIN-SUFFIX,copilot.cloud.microsoft
+  - DOMAIN-SUFFIX,copilot.microsoft.com
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,ai.azure.com
 
-  # >> xAI / Grok
+  # >> SpaceXSI / Grok / Cursor
   - DOMAIN-SUFFIX,grok.com
+  - DOMAIN,grok.x.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,grok-sandbox.com
+  - DOMAIN-SUFFIX,groksupport.com
+  - DOMAIN-SUFFIX,groktpcontent.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,cursorvm.com
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
 
   # >> groq
   - DOMAIN-SUFFIX,groq.com
@@ -181,19 +217,20 @@ payload:
 
   # NVIDIA
   - DOMAIN,integrate.api.nvidia.com
+  - DOMAIN-SUFFIX,api.nvidia.com
+  - DOMAIN,api.ngc.nvidia.com
+  - DOMAIN,build.nvidia.com
 
   # Hugging Face
   - DOMAIN,router.huggingface.co
-  
-  # GitHub / Microsoft Copilot
-  - DOMAIN-SUFFIX,copilot.cloud.microsoft
-  - DOMAIN-SUFFIX,copilot.microsoft.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-  - DOMAIN,copilot-proxy.githubusercontent.com
-  - DOMAIN,api.githubcopilot.com
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,hf.space
 
-  # Meta AI
-  - DOMAIN,imagine.meta.com
+  # Ollama
+  - DOMAIN-SUFFIX,ollama.ai
+  - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN-SUFFIX,lmstudio.ai
 
   # Hyperbolic
   - DOMAIN,api.hyperbolic.xyz
@@ -236,15 +273,28 @@ payload:
 
   # >> OpenRouter AI - Unified Relay
   # see https://github.com/SukkaW/Surge/pull/86 for reason that only root domain get proxied
-  - DOMAIN,openrouter.ai
+  - DOMAIN-SUFFIX,openrouter.ai
 
   - DOMAIN,api.together.xyz
   - DOMAIN,sydney.bing.com
-  - DOMAIN-SUFFIX,ai.azure.com
   - DOMAIN-SUFFIX,claudeusercontent.com
-  - DOMAIN-SUFFIX,cursor.com
-  - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,grazie.ai
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.ai
+  - DOMAIN-SUFFIX,windsurf.build
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,augment.dev
+  - DOMAIN-SUFFIX,cline.bot
+  - DOMAIN-SUFFIX,roocode.com
+  - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,opencode.com
+  - DOMAIN-SUFFIX,opencode.dev
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,context7.com
+  - DOMAIN-SUFFIX,warp.dev
+  - DOMAIN-SUFFIX,zed.dev
 
   # >> Gemma
   - DOMAIN-SUFFIX,multiplayer.api.gamma.app

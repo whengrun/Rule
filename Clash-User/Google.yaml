@@ -13,6 +13,28 @@ payload:
   - DOMAIN-SUFFIX,jules.google
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,gstatic.com
+  # >> Google AI Supplement
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,recaptcha.net
+  - DOMAIN-KEYWORD,colab
+  - DOMAIN-KEYWORD,developerprofiles
+  - DOMAIN-KEYWORD,generativeai
+  - DOMAIN-KEYWORD,generativelanguage
+    # Google AI Studio
+  - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,notebooklm.google.com
+  # Android Studio
+  # Antigravity
+  - DOMAIN,antigravity.google
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+
   # Here is how gemini.google.com doing HTTP 429 right now:
   #
   # without a special cookie, gemini.google.com will return HTTP 302 to the following URL with
@@ -38,24 +60,11 @@ payload:
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-  # Google AI Studio
-  - DOMAIN,ai.google.dev
-  - DOMAIN-SUFFIX,g.ai
-  - DOMAIN-SUFFIX,aistudio.google.com
-  - DOMAIN-SUFFIX,makersuite.google.com
-  - DOMAIN,alkalicore-pa.clients6.google.com
-  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN-SUFFIX,generativeai.google
   # NotebookLM
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,notebooklm.google.com
   # Jules
   - DOMAIN,jules.google.com
-  # Android Studio
-  # Antigravity
-  - DOMAIN,antigravity.google
-  - DOMAIN,antigravity-unleash.goog
-
 
   - DOMAIN-KEYWORD,gmail
   - DOMAIN-KEYWORD,google
@@ -94,11 +103,6 @@ payload:
   - DOMAIN-SUFFIX,android.apis.google.com
   - DOMAIN-SUFFIX,tenor.googleapis.com
 
-  # AI
-  - DOMAIN,aistudio.google.com
-  - DOMAIN,generativelanguage.googleapis.com
-  - DOMAIN,notebooklm.google.com
-  
   # YouTube
   # USER-AGENT,*youtube*
   # USER-AGENT,YouTube*
