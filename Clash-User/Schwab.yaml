@@ -1,0 +1,27 @@
+# target-client: mihomo
+payload:
+  # 内容：Schwab
+  # 嘉信理财核心域名与 CDN 静态资源
+  - DOMAIN-SUFFIX,schwab.com
+  - DOMAIN-SUFFIX,schwabcdn.com
+  - DOMAIN-SUFFIX,schwab.net
+  - DOMAIN-SUFFIX,aboutschwab.com
+  - DOMAIN-SUFFIX,schwabapi.com
+  - DOMAIN-SUFFIX,schwabplan.com
+  - DOMAIN-SUFFIX,schwabinstitutional.com
+  - DOMAIN-SUFFIX,schwab.com.hk
+  - DOMAIN-SUFFIX,schwab.co.uk
+
+  # 原德美利证券（TD Ameritrade）及 thinkorswim 交易端接口
+  - DOMAIN-SUFFIX,tdameritrade.com
+  - DOMAIN-SUFFIX,thinkorswim.com
+
+  # 嘉信自有 ASN（AS6949 主网段，AS1399 备用网段）
+  - IP-ASN,6949,no-resolve
+  - IP-ASN,1399,no-resolve
+
+  # 嘉信自有核心 IPv4 段（防止 App 端直连 IP 导致分流泄漏）
+  - IP-CIDR,162.93.0.0/16,no-resolve
+  - IP-CIDR,74.114.36.0/22,no-resolve
+
+ 
